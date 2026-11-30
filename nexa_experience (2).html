@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore NEXA cars and send a personal car enquiry or test-drive request.">
+<title>NEXA EXPERIENCE | Car Enquiry</title>
+<style>
+:root{--navy:#071b35;--blue:#123e68;--gold:#c9a96e;--ink:#172437;--muted:#64748b;--paper:#f5f7fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+header{background:linear-gradient(115deg,#06162c,#123e68);color:white;padding:22px max(5vw,20px) 56px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1120px;margin:auto}
+.logo{font-weight:800;letter-spacing:2px;font-size:20px}.tag{font-size:11px;color:#d9c49e;letter-spacing:2px}
+nav a{color:white;text-decoration:none;font-size:14px;margin-left:18px}
+.hero{max-width:1120px;margin:58px auto 0;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.02;margin:12px 0}.hero p{color:#d6e0ec;line-height:1.7;max-width:520px}
+.eyebrow{color:#d9c49e;text-transform:uppercase;letter-spacing:3px;font-size:12px}
+.hero-art{min-height:250px;border:1px solid #ffffff30;border-radius:22px;background:radial-gradient(ellipse at 50% 75%,#47708e,#122e4c 55%,#081a30);display:flex;align-items:center;justify-content:center;padding:20px;text-align:center;color:#e5edf5}
+.hero-art strong{font-size:clamp(28px,4vw,48px);letter-spacing:3px}
+main{max-width:1120px;margin:-25px auto 60px;padding:0 20px}
+.panel{background:white;border-radius:20px;padding:28px;box-shadow:0 12px 35px #12243a12;margin-bottom:24px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}
+h2{margin:0;font-size:26px;color:var(--navy)}.sub{color:var(--muted);font-size:14px;margin:8px 0 0}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.car{border:1px solid #e4e9ef;border-radius:15px;padding:18px;background:#fff}
+.car-photo{display:block;width:100%;height:145px;object-fit:cover;object-position:center;border-radius:11px;background:#e8edf3}
+.car h3{margin:13px 0 5px}.car p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+label{font-size:13px;font-weight:650;display:block;margin-bottom:7px}
+input,select,textarea{width:100%;border:1px solid #d9e0e8;border-radius:10px;padding:13px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}.full{grid-column:1/-1}
+button{border:0;border-radius:11px;background:var(--gold);color:#172437;font-weight:750;padding:14px 20px;font-size:15px;cursor:pointer}
+button:hover{filter:brightness(.96)}.note{font-size:12px;color:var(--muted);line-height:1.55}
+.status{font-size:13px;margin-top:12px;min-height:18px;color:#17633b}
+footer{text-align:center;padding:26px 20px;background:#071b35;color:#d5deea;font-size:12px;line-height:1.7}
+@media(max-width:720px){.hero{grid-template-columns:1fr;margin-top:38px}.hero-art{min-height:160px}.cars{grid-template-columns:1fr 1fr}form{grid-template-columns:1fr}.full{grid-column:auto}nav a{margin-left:8px}.panel{padding:20px}}
+@media(max-width:430px){.cars{grid-template-columns:1fr} .car-photo{height:190px}nav a{font-size:12px}.logo{font-size:17px}}
+</style>
+</head>
+<body>
+<header>
+  <nav><div><div class="logo">NEXA EXPERIENCE</div><div class="tag">EXPLORE • ENQUIRE • EXPERIENCE</div></div>
+    <div><a href="#cars">Cars</a><a href="#enquiry">Enquiry</a></div>
+  </nav>
+  <section class="hero">
+    <div><div class="eyebrow">Sawai Madhopur, Rajasthan · Your car search starts here</div><h1>Find the car<br>that fits you.</h1>
+      <p>Explore selected Maruti Suzuki NEXA models and send a personal enquiry or test-drive request. Get in touch directly on WhatsApp.</p>
+      <a href="#enquiry"><button>Send an Enquiry →</button></a>
+    </div>
+    <div class="hero-art"><div><div style="font-size:44px">✦</div><strong>DRIVE YOUR<br>NEXT CHAPTER</strong><div style="margin-top:12px;color:#d9c49e;font-size:12px;letter-spacing:2px">NEXA EXPERIENCE</div></div></div>
+  </section>
+</header>
+<main>
+  <section class="panel" id="cars">
+    <div class="section-head"><div><h2>Explore the range</h2><p class="sub">Choose a model to start your enquiry.</p></div></div>
+    <div class="cars">
+      <article class="car"><img class="car-photo" src="https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:0da4dca8-6920-42bf-a28f-e072811b6c91/as/Desktop-Baleno-Festive.jpg?height=823&amp;width=1920" alt="Maruti Suzuki Baleno"><h3>Baleno</h3><p>Premium hatchback</p></article>
+      <article class="car"><img class="car-photo" src="https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:5e214153-acf3-4637-8846-0978f4da6931/as/Desktop-Fronx-Festive.jpg?height=3429&amp;width=8000" alt="Maruti Suzuki Fronx"><h3>Fronx</h3><p>Sporty crossover</p></article>
+      <article class="car"><img class="car-photo" src="https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:bb900309-62e8-40ae-b7bb-052232ac410e/as/Desktop-GV-Festive.jpg?height=823&amp;width=1920" alt="Maruti Suzuki Grand Vitara"><h3>Grand Vitara</h3><p>Premium SUV</p></article>
+      <article class="car"><img class="car-photo" src="https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:91ca4f3f-930b-45dc-854b-ccb5d1ccbc85/as/Desktop-Xl6-Festive.jpg?height=823&amp;width=1920" alt="Maruti Suzuki XL6"><h3>XL6</h3><p>Premium 6-seater</p></article>
+      <article class="car"><img class="car-photo" src="https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:6d865e04-90cf-4c31-8c77-5208376156b2/as/Dektop-Jimny-Festive.jpg?height=643&amp;width=1500" alt="Maruti Suzuki Jimny"><h3>Jimny</h3><p>Off-road focused SUV</p></article>
+      <article class="car"><img class="car-photo" src="https://www.nexaexperience.com/adobe/assets/urn:aaid:aem:6d8eeab4-5581-4cc5-9c77-5208376156b2/as/Desktop-Invicto-Festive.jpg?height=823&amp;width=1920" alt="Maruti Suzuki Invicto"><h3>Invicto</h3><p>Premium MPV</p></article>
+    </div>
+  </section>
+  <section class="panel" id="enquiry">
+    <h2>Get a call back / test drive</h2><p class="sub">Share your details. Your enquiry will open in WhatsApp; Google Sheets can be connected after deploying the script below.</p>
+    <form id="leadForm">
+      <div><label for="name">Your name *</label><input id="name" name="name" required maxlength="80" placeholder="Enter your name"></div>
+      <div><label for="phone">Mobile number *</label><input id="phone" name="phone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></div>
+      <div><label for="model">Car interested in *</label><select id="model" name="model" required><option value="">Select a car</option><option>Baleno</option><option>Fronx</option><option>Grand Vitara</option><option>XL6</option><option>Jimny</option><option>Invicto</option><option>Other / Need suggestion</option></select></div>
+      <div><label for="request">Enquiry type</label><select id="request" name="request"><option>Price / Offer</option><option>Test Drive</option><option>Variant / Features</option><option>Finance / EMI</option><option>Exchange</option></select></div>
+      <div class="full"><label for="city">City</label><input id="city" name="city" value="Sawai Madhopur, Rajasthan" placeholder="Your city"></div>
+      <div class="full"><label for="message">Additional message (optional)</label><textarea id="message" name="message" maxlength="500" placeholder="Tell us what you would like to know"></textarea></div>
+      <div class="full"><button type="submit">Send Enquiry on WhatsApp</button><div class="status" id="status" role="status"></div>
+      <p class="note">By submitting, you agree that the details you enter may be used to respond to this enquiry. Avoid entering sensitive information.</p></div>
+    </form>
+  </section>
+  <p class="note">Independent personal enquiry page. This is not the official Maruti Suzuki / NEXA website and is not presented as an authorised dealership page. Model availability, prices and offers must be confirmed with an authorised showroom.</p>
+</main>
+<footer>© <span id="year"></span> NEXA EXPERIENCE · Personal car enquiry page<br>Location: Sawai Madhopur, Rajasthan · WhatsApp enquiries: +91 80589 98123</footer>
+<script>
+const WHATSAPP_NUMBER = "918058998123";
+// Paste your deployed Google Apps Script Web App URL here to also save leads in Google Sheets.
+const GOOGLE_SHEETS_WEB_APP_URL = "";
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("leadForm").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+  const data = Object.fromEntries(new FormData(form).entries());
+  const status = document.getElementById("status");
+  const text = [
+    "NEXA EXPERIENCE - New Enquiry",
+    "Name: " + data.name,
+    "Mobile: " + data.phone,
+    "Car: " + data.model,
+    "Enquiry: " + data.request,
+    "City: " + (data.city || "-"),
+    "Message: " + (data.message || "-")
+  ].join("\n");
+  if (GOOGLE_SHEETS_WEB_APP_URL) {
+    try {
+      await fetch(GOOGLE_SHEETS_WEB_APP_URL, {
+        method: "POST", mode: "no-cors",
+        headers: {"Content-Type":"application/x-www-form-urlencoded;charset=UTF-8"},
+        body: new URLSearchParams(data).toString()
+      });
+      status.textContent = "Enquiry submitted. WhatsApp is opening too.";
+    } catch (e) {
+      status.textContent = "WhatsApp is opening. Please also check your Google Sheets setup.";
+    }
+  } else {
+    status.textContent = "WhatsApp is opening. Google Sheets connection is not configured yet.";
+  }
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+});
+</script>
+</body>
+</html>
